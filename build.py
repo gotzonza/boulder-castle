@@ -12,7 +12,8 @@ LANGS = list(TEXT); E = html.escape
 MONTHS = {"en": "January February March April May June July August September October November December".split(),
           "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()}
 LEGAL = {"privacy.html": ("en", "privacy", "privacidad.html"), "privacidad.html": ("es", "privacy", "privacy.html"),
-         "support.html": ("en", "help", "ayuda.html"), "ayuda.html": ("es", "help", "support.html")}
+         "support.html": ("en", "help", "ayuda.html"), "ayuda.html": ("es", "help", "support.html"),
+         "licenses.html": ("en", "licenses", "licencias.html"), "licencias.html": ("es", "licenses", "licenses.html")}
 WORLDS = "meadow desert swamp snow volcano moon sea cake circus sky".split()
 ARMS = "rock oil wall bows kinds quake tar fist bees".split()
 BUGS = "barrel jumper small_fat balloon shield big_fat pot iron puffer cookie juggler kite".split()
@@ -115,9 +116,9 @@ def head(l, up, title, about, file, alts=None):
 '''
 
 def foot(l, up):
-    t = TEXT[l]; p, h = ("privacidad.html", "ayuda.html") if l == "es" else ("privacy.html", "support.html")
+    t = TEXT[l]; p, h, c = ("privacidad.html", "ayuda.html", "licencias.html") if l == "es" else ("privacy.html", "support.html", "licenses.html")
     lang = "" if l in ("en", "es") else ' hreflang="en"'
-    return f'''<footer><nav aria-label="{E(name(l))}"><a href="{up}{p}"{lang}>{E(t["privacy"])}</a><a href="{up}{h}"{lang}>{E(t["help"])}</a><a href="mailto:{SITE["mail"]}?subject={quote(name(l))}">{E(t["write"])}</a></nav>
+    return f'''<footer><nav aria-label="{E(name(l))}"><a href="{up}{p}"{lang}>{E(t["privacy"])}</a><a href="{up}{h}"{lang}>{E(t["help"])}</a><a href="{up}{c}"{lang}>{E(t["licenses"])}</a><a href="mailto:{SITE["mail"]}?subject={quote(name(l))}">{E(t["write"])}</a></nav>
 <p>© {SITE["updated"][:4]} {E(SITE["company"])}</p><p>{E(t.get("letters", TEXT["en"]["letters"]))}</p></footer>'''
 
 def tongues(l, up):
