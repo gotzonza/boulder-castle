@@ -14,7 +14,7 @@
   "skip": "Skip to the content",
   "menu": "Language",
   "look_h": "A whole battle in under a minute",
-  "look_p": "Three pushes, a gift after the first one, and it is over. Win or lose, you are back in with one tap.",
+  "look_p": "Three pushes, one choice between two upgrades halfway through, and it is over. Win or lose, you are back in with one tap.",
   "still": "The game: hundreds of purple and yellow critters piled up against the wall, and one on springs jumping in the face of the castle.",
   "how_h": "One finger is enough",
   "how": [
@@ -31,8 +31,8 @@
     "the bell when the heap gets too high. The ground shakes and down it all comes."
    ],
    [
-    "Unwrap",
-    "the gift that comes after the first push. It is for that game only. Yes, it can be a cow."
+    "Pick",
+    "one of two upgrades, once in each game. Yes, one of them can be a cow."
    ]
   ],
   "arms_h": "He feels safer with things on his wall",
@@ -102,7 +102,7 @@
   "skip": "Ir al contenido",
   "menu": "Idioma",
   "look_h": "Una batalla entera en menos de un minuto",
-  "look_p": "Tres empujones, un regalo después del primero, y se acabó. Ganes o pierdas, vuelves con un toque.",
+  "look_p": "Tres empujones, una mejora a elegir entre dos a media batalla, y se acabó. Ganes o pierdas, vuelves con un toque.",
   "still": "El juego: cientos de bichos morados y amarillos amontonados contra la muralla mientras el castillo mira horrorizado.",
   "how_h": "Con un dedo basta",
   "how": [
@@ -119,8 +119,8 @@
     "cuando la montaña suba demasiado. Tiembla el suelo y se viene todo abajo."
    ],
    [
-    "Abre",
-    "el regalo que llega tras el primer empujón. Es solo para esa partida. Sí, puede ser una vaca."
+    "Elige",
+    "una de dos mejoras, una vez por partida. Sí, una puede ser una vaca."
    ]
   ],
   "arms_h": "Con cosas en la muralla está más tranquilo",
@@ -190,7 +190,7 @@
   "skip": "Aller au contenu",
   "menu": "Langue",
   "look_h": "Toute une bataille en moins d'une minute",
-  "look_p": "Trois assauts, un cadeau après le premier, et c'est fini. Gagné ou perdu, on repart d'un geste.",
+  "look_p": "Trois assauts, une amélioration à choisir entre deux en pleine bataille, et c'est fini. Gagné ou perdu, on repart d'un geste.",
   "still": "Le jeu : des centaines de bestioles violettes et jaunes entassées contre le rempart, sous le regard horrifié du château.",
   "how_h": "Un doigt suffit",
   "how": [
@@ -207,8 +207,8 @@
     "quand la montagne monte trop haut. Le sol tremble et tout s'écroule."
    ],
    [
-    "Ouvre",
-    "le cadeau qui arrive après le premier assaut. Il ne sert que pour cette partie. Oui, c'est parfois une vache."
+    "Choisis",
+    "une amélioration sur deux, une fois par partie. Oui, l'une d'elles peut être une vache."
    ]
   ],
   "arms_h": "Il se sent mieux avec un rempart bien garni",
@@ -275,7 +275,7 @@
   "skip": "Vai al contenuto",
   "menu": "Lingua",
   "look_h": "Una battaglia intera in meno di un minuto",
-  "look_p": "Tre assalti, un regalo dopo il primo, e via. Che tu vinca o perda, si riparte con un tocco.",
+  "look_p": "Tre assalti, un potenziamento da scegliere tra due a metà battaglia, e via. Che tu vinca o perda, si riparte con un tocco.",
   "still": "Il gioco: centinaia di mostri viola e gialli ammucchiati contro le mura mentre il castello guarda inorridito.",
   "how_h": "Basta un dito",
   "how": [
@@ -292,8 +292,8 @@
     "quando la montagna sale troppo. La terra trema e viene giù tutto."
    ],
    [
-    "Apri",
-    "il regalo che arriva dopo il primo assalto. Vale solo per quella partita. Sì, può essere una mucca."
+    "Scegli",
+    "uno di due potenziamenti, una volta per partita. Sì, uno può essere una mucca."
    ]
   ],
   "arms_h": "Con qualcosa sulle mura è più tranquillo",
@@ -360,7 +360,7 @@
   "skip": "Zum Inhalt",
   "menu": "Sprache",
   "look_h": "Eine ganze Schlacht in unter einer Minute",
-  "look_p": "Drei Angriffe, nach dem ersten ein Geschenk, fertig. Gewonnen oder verloren: Ein Tippen, und es geht weiter.",
+  "look_p": "Drei Angriffe, mittendrin eine von zwei Verbesserungen, fertig. Gewonnen oder verloren: Ein Tippen, und es geht weiter.",
   "still": "Das Spiel: Hunderte lila und gelbe Viecher stapeln sich an der Mauer, und die Burg sieht entsetzt zu.",
   "how_h": "Ein Finger genügt",
   "how": [
@@ -377,8 +377,8 @@
     "und zwar die Glocke, wenn der Berg zu hoch wird. Die Erde bebt, und alles stürzt ein."
    ],
    [
-    "Auspacken",
-    "und zwar das Geschenk nach dem ersten Angriff. Es gilt nur für diese Runde. Ja, es kann eine Kuh sein."
+    "Wählen",
+    "und zwar eine von zwei Verbesserungen, einmal pro Runde. Ja, eine davon kann eine Kuh sein."
    ]
   ],
   "arms_h": "Mit etwas auf der Mauer ist ihr wohler",
@@ -445,7 +445,7 @@
   "skip": "Ir para o conteúdo",
   "menu": "Idioma",
   "look_h": "Uma batalha inteira em menos de um minuto",
-  "look_p": "Três ataques, um presente depois do primeiro, e acabou. Ganhando ou perdendo, você volta com um toque.",
+  "look_p": "Três ataques, uma melhoria para escolher entre duas no meio da batalha, e acabou. Ganhando ou perdendo, você volta com um toque.",
   "still": "O jogo: centenas de bichos roxos e amarelos amontoados contra a muralha enquanto o castelo olha horrorizado.",
   "how_h": "Basta um dedo",
   "how": [
@@ -462,8 +462,8 @@
     "quando a montanha subir demais. O chão treme e desaba tudo."
    ],
    [
-    "Abra",
-    "o presente que chega depois do primeiro ataque. Vale só para aquela partida. Sim, pode ser uma vaca."
+    "Escolha",
+    "uma de duas melhorias, uma vez por partida. Sim, uma delas pode ser uma vaca."
    ]
   ],
   "arms_h": "Com coisas na muralha ele fica mais calmo",
@@ -530,7 +530,7 @@
   "skip": "本文へ",
   "menu": "言語",
   "look_h": "1分以内にひと合戦",
-  "look_p": "攻撃は3回。1回目のあとに、プレゼントがひとつ。勝っても負けても、タップひとつですぐ再挑戦。",
+  "look_p": "攻撃は3回。戦いの途中で、2つの強化から1つを選ぶだけ。勝っても負けても、タップひとつですぐ再挑戦。",
   "still": "ゲーム画面：城壁に積み重なるむらさきと黄色の大群を、お城がおびえた顔で見ている。",
   "how_h": "指1本で遊べます",
   "how": [
@@ -547,8 +547,8 @@
     "山が高くなりすぎたら鐘を。地面がゆれて、ぜんぶ崩れます。"
    ],
    [
-    "あける",
-    "1回目の攻撃のあとに、プレゼントが届きます。使えるのはそのプレイだけ。はい、牛のこともあります。"
+    "えらぶ",
+    "1プレイに1回、2つの強化から1つ。はい、牛のこともあります。"
    ]
   ],
   "arms_h": "城壁に何かあると安心します",
