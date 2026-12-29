@@ -142,6 +142,18 @@
     crowd = dt => { if (seen && slots.length) { step(dt); paint(); } };
   }
 
+  // ---------------------------------------------------------------- the film: silent, and only while it is in sight. Whoever stops it, stops it for good
+  const film = document.querySelector('.film video');
+  if (film && !still.matches && !navigator.connection?.saveData) {
+    let ours = false, theirs = false;
+    film.addEventListener('pause', () => { if (!ours && !film.ended) theirs = true; ours = false; });
+    film.addEventListener('play', () => { theirs = false; });
+    new IntersectionObserver(e => {
+      if (e[0].isIntersecting) { if (!theirs && film.paused) film.play().catch(() => {}); }
+      else if (!film.paused) { ours = true; film.pause(); }
+    }, { threshold: .35 }).observe(film);
+  }
+
   // ---------------------------------------------------------------- the clock
   addEventListener('pointermove', e => { for (const f of faces) f.see = [e.clientX, e.clientY]; }, { passive: true });
   if (faces[1]) faces[1].mood = 'fear';

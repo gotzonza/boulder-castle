@@ -136,7 +136,7 @@ def page(l):
     bosses = "".join(bug("boss-" + k, w["N_" + k], w["A_" + k], w["H_" + k]) for k in BOSSES)
     worlds = "".join(f'<li><figure>{img(up, "world-" + k)}<figcaption>{E(cap(w["W_" + k]))}</figcaption></figure></li>' for k in WORLDS)
     faq = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in t["faq"])
-    film = f'<video controls playsinline preload="none" poster="{up}img/still.webp" src="{up}{SITE["video"]}"></video>' if SITE["video"] else img(up, "still", t["still"])
+    film = f'<video controls muted loop playsinline preload="none" width="1280" height="720" poster="{up}img/poster.webp" src="{up}{stamp(SITE["video"])}" aria-label="{E(t["still"])}"></video>' if SITE["video"] else img(up, "still", t["still"])
     nav = "".join(f'<a href="#{k}">{E(t["n_" + k])}</a>' for k in ("how", "arms", "bugs", "worlds", "faq"))
     return head(l, up, f"{n} | iPhone, iPad" if l != "ja" else f"{n}｜iPhone・iPad", t["about"], "" if l == "en" else l + "/") + f'''<body class="l-{l}">
 <a class="skip" href="#main">{E(t["skip"])}</a>
