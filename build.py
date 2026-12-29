@@ -2,7 +2,7 @@
 """Builds the site into docs/. The name of the game is only in src/site.json.
 ./build.py           writes the pages and cuts the letters down to the characters in use
 ./build.py --fast    pages only"""
-import hashlib, html, json, math, os, random, re, shutil, sys
+import hashlib, html, json, math, os, random, re, shutil, sys, urllib.request
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__)); SRC = ROOT + "/src"; OUT = ROOT + "/docs"
@@ -198,6 +198,17 @@ def lost():
 </html>
 '''
 
+def oldest():
+    """The game reads version.json: whoever has an older version has to update. It must be one that can be had, or nobody could play."""
+    v = SITE["oldest"]; n = lambda t: [int(x) for x in t.split(".")] + [0] * (3 - t.count("."))
+    if not re.fullmatch(r"\d+(\.\d+){0,2}", v): sys.exit(f"site.json: oldest is not a version: {v!r}")
+    if n(v) > n("1.0"):
+        try:
+            with urllib.request.urlopen("https://itunes.apple.com/lookup?id=6853341966&country=us", timeout=15) as r: live = json.load(r)["results"][0]["version"]
+        except Exception as e: sys.exit(f"site.json: oldest is {v}, and the App Store does not say which one it has ({type(e).__name__})")
+        if n(v) > n(live): sys.exit(f"site.json: oldest is {v} and the App Store has {live}: nobody could play. First release it, and wait a day")
+    return json.dumps({"oldest": v})
+
 def write(file, s):
     os.makedirs(os.path.dirname(f"{OUT}/{file}"), exist_ok=True); open(f"{OUT}/{file}", "w", encoding="utf-8").write(s)
 
@@ -215,7 +226,7 @@ def letters():
 if __name__ == "__main__":
     css = open(f"{SRC}/style.css", encoding="utf-8").read()
     for k in range(1, 7): css = css.replace(f"TORN{k}", torn(k * 7))
-    write("style.css", css); shutil.copy(f"{SRC}/castle.js", f"{OUT}/castle.js"); write(".nojekyll", "")
+    write("style.css", css); shutil.copy(f"{SRC}/castle.js", f"{OUT}/castle.js"); write(".nojekyll", ""); write("version.json", oldest())
     for l in LANGS: write("index.html" if l == "en" else f"{l}/index.html", page(l))
     for f in LEGAL: write(f, legal(f))
     write("404.html", lost())
