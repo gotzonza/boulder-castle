@@ -60,8 +60,7 @@ a.badge{background:var(--red)}a.badge:hover{background:#8c2413}
 .keys{position:absolute;z-index:5;left:var(--gap);bottom:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap}
 .keys[hidden]{display:none}
 button{border:0;cursor:pointer;color:var(--ink);background:var(--gold);font-size:1.2rem;padding:.85rem 1.3rem .8rem;clip-path:TORN4}
-button+button{background:var(--cream);clip-path:TORN5}
-button:hover{background:#ffcf5a}button+button:hover{background:var(--light)}button:active{transform:translateY(3px)}
+button:hover{background:#ffcf5a}button:active{transform:translateY(3px)}
 .keys button:focus-visible,.tongues summary:focus-visible,a.badge:focus-visible{outline:3px dashed var(--ink);outline-offset:-7px;box-shadow:none}
 
 /* ---- a minute */

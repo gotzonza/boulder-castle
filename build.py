@@ -143,7 +143,7 @@ def page(l):
 <div class="say">{logo(l)}<p class="tagline">{E(t["tagline"])}</p>{badge(t)}</div>
 <div class="yard">{castle(up, cls="main")}</div>
 <canvas id="crowd" aria-hidden="true" data-img="{up}img/"></canvas>
-<div class="keys" hidden><button type="button" id="throw">{E(t["throw"])}</button><button type="button" id="stop" data-go="{E(t["go"])}">{E(t["stop"])}</button></div>
+<div class="keys" hidden><button type="button" id="throw">{E(t["throw"])}</button></div>
 </section>
 
 <section class="look" id="look">{edge(3)}<div class="wrap"><div class="theatre"><div class="film">{film}</div><i class="cur l"></i><i class="cur r"></i><i class="val"></i></div><div class="words"><h2>{E(t["look_h"])}</h2><p>{E(t["look_p"])}</p></div></div></section>

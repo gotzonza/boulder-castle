@@ -73,7 +73,7 @@
     const g = box.getContext('2d'), pic = n => { const i = new Image(); i.src = box.dataset.img + n + '.webp'; return i; };
     const sheet = pic('bugs'), rocks = [pic('arm-boulder'), pic('arm-boulder'), pic('arm-cow'), pic('arm-boulder'), pic('arm-bomb')];
     const BITS = ['#7a4fd0', '#f6e7c8', '#ffcf3a', '#c9502f', '#8a55ea'];
-    let W = 0, H = 0, cw = 0, cx = 0, floor = 0, z = 0, slots = [], bugs = [], bits = [], shot = [], idle = 0, thrown = 0, on = true, seen = true;
+    let W = 0, H = 0, cw = 0, cx = 0, floor = 0, z = 0, slots = [], bugs = [], bits = [], shot = [], idle = 0, thrown = 0, seen = true;
 
     const lay = () => {
       const s = stage.getBoundingClientRect(), c = me.svg.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
@@ -120,7 +120,7 @@
     };
     const put = b => {
       if (b.gone || b.m === 0 && b.x < -z || b.x > W + z) return;
-      const j = b.m === 2 && on ? Math.sin(b.p * 5) * .07 : b.m === 0 ? Math.sin(b.p * 11) * .12 : b.a;
+      const j = b.m === 2 ? Math.sin(b.p * 5) * .07 : b.m === 0 ? Math.sin(b.p * 11) * .12 : b.a;
       g.save(); g.translate(b.x, floor - b.h - z * .42); g.rotate(j); g.drawImage(sheet, b.look * 160, 0, 160, 160, -z * .72, -z * .72, z * 1.44, z * 1.44); g.restore();
     };
     const paint = () => {
@@ -129,20 +129,17 @@
       for (const b of bits) { g.save(); g.translate(b.x, b.y); g.rotate(b.a); g.scale(1, Math.cos(b.a * 1.7)); g.fillStyle = b.c; g.fillRect(-b.w / 2, -b.w / 3, b.w, b.w * .66); g.restore(); }
     };
 
-    const aim = e => { if (e.target.closest('a,button,summary,.tongues,.badge')) return; const r = stage.getBoundingClientRect(), y = Math.min(e.clientY - r.top, floor); if (!on) flip(); toss(e.clientX - r.left, y); me.see = [e.clientX, e.clientY]; };
-    const stop = document.getElementById('stop'), words = stop.textContent;
-    const flip = () => { on = !on; stop.textContent = on ? words : stop.dataset.go; };
+    const aim = e => { if (e.target.closest('a,button,summary,.tongues,.badge')) return; const r = stage.getBoundingClientRect(), y = Math.min(e.clientY - r.top, floor); toss(e.clientX - r.left, y); me.see = [e.clientX, e.clientY]; };
     stage.addEventListener('click', aim);
     document.getElementById('throw').addEventListener('click', () => {
-      if (!on) flip(); const top = bugs.filter(b => b.m === 2 && !b.gone).sort((a, b) => b.h - a.h)[0] || bugs.find(b => b.m < 3 && b.x > 0 && b.x < W);
+      const top = bugs.filter(b => b.m === 2 && !b.gone).sort((a, b) => b.h - a.h)[0] || bugs.find(b => b.m < 3 && b.x > 0 && b.x < W);
       const r = stage.getBoundingClientRect(), x = top ? top.x : cx, y = top ? floor - top.h : floor; me.see = [r.left + x, r.top + y]; toss(x, y);
     });
-    stop.addEventListener('click', flip); stop.hidden = still.matches; stop.style.display = still.matches ? 'none' : '';
     document.querySelector('.keys').hidden = false;
     new IntersectionObserver(e => { seen = e[0].isIntersecting; }).observe(stage);
     let wait; new ResizeObserver(() => { clearTimeout(wait); wait = setTimeout(lay, 60); }).observe(stage);
     sheet.decode().then(() => { lay(); if (still.matches) paint(); }).catch(() => {});
-    crowd = dt => { if (seen && on && slots.length) { step(dt); paint(); } };
+    crowd = dt => { if (seen && slots.length) { step(dt); paint(); } };
   }
 
   // ---------------------------------------------------------------- the clock
