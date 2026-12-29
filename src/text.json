@@ -1,0 +1,617 @@
+{
+ "en": {
+  "lang": "English",
+  "tagline": "One minute. One nervous castle. A very large number of purple bugs.",
+  "about": "A castle of wood and paper, scared stiff, against a tide of climbing bugs. Games of under a minute, 100 levels, ten worlds. For iPhone and iPad.",
+  "soon": "Coming soon to the App Store",
+  "get": "Get it on the App Store",
+  "throw": "Throw a rock",
+  "stop": "Stop the bugs",
+  "go": "Let them loose",
+  "n_how": "How to play",
+  "n_arms": "Defences",
+  "n_bugs": "Bugs",
+  "n_worlds": "Worlds",
+  "n_faq": "Questions",
+  "skip": "Skip to the content",
+  "menu": "Language",
+  "look_h": "A whole battle in under a minute",
+  "look_p": "Three pushes, a choice of two upgrades after each of the first two, and it is over. Win or lose, you are back in with one tap.",
+  "still": "The game: hundreds of purple and yellow bugs piled up against the wall, and one on springs jumping in the face of the castle.",
+  "how_h": "One finger is enough",
+  "how": [
+   [
+    "Tap",
+    "and a boulder lands in the thick of them."
+   ],
+   [
+    "Drag",
+    "the cauldron along the wall. It pours."
+   ],
+   [
+    "Ring",
+    "the bell when the heap gets too high. The ground shakes and down it all comes."
+   ],
+   [
+    "Pick",
+    "one of two upgrades between pushes. Yes, one of them is a cow."
+   ]
+  ],
+  "arms_h": "He feels safer with things on his wall",
+  "arms_p": "Coins buy nine defences that stay for good. Each one changes how it looks and how it fights as it grows.",
+  "bugs_h": "Know who is climbing on you",
+  "bugs_p": "Most of them only run, pile up and climb. Others have ideas of their own.",
+  "plain": [
+   "The usual ones",
+   "one is nothing; there is never one"
+  ],
+  "boss_h": "Every five levels, somebody big",
+  "boss_p": "The last one we would rather not talk about.",
+  "worlds_h": "Ten worlds, the same panic",
+  "worlds_p": "100 levels, from the meadow to the clouds. The castle dresses up for every world.",
+  "faq_h": "Questions",
+  "faq": [
+   [
+    "When does it come out?",
+    "Soon. There is no date yet. When it is out, the button at the top of this page will take you to it."
+   ],
+   [
+    "What does it cost?",
+    "Nothing to download and play. It has ads and optional purchases: packs of coins, and one pack that also removes the ads between games."
+   ],
+   [
+    "Are there many ads?",
+    "None in your first five games and never in the middle of one. After that, about one every five or six games. There are also videos you can choose to watch for coins."
+   ],
+   [
+    "Can it be finished without paying?",
+    "Yes, all 100 levels. Coins are earned by playing."
+   ],
+   [
+    "Does it work without a connection?",
+    "Yes. Without one there are no ads and nothing can be bought; everything else works."
+   ],
+   [
+    "What do I need?",
+    "An iPhone or iPad with iOS 17 or iPadOS 17, or later."
+   ],
+   [
+    "What languages does it speak?",
+    "English, Spanish, French, Italian, German, Portuguese and Japanese."
+   ]
+  ],
+  "end_h": "He is counting on you",
+  "privacy": "Privacy",
+  "help": "Help",
+  "write": "Write to us",
+  "letters": "Letters: New Rocker and Reggae One (SIL Open Font License)",
+  "lost_h": "Nobody has climbed this far",
+  "lost_p": "This page does not exist.",
+  "home": "Back to the castle"
+ },
+ "es": {
+  "lang": "Español",
+  "tagline": "Un minuto. Un castillo muy nervioso. Y una barbaridad de bichos morados.",
+  "about": "Un castillo de madera y papel, muerto de miedo, contra una marea de bichos que trepan. Partidas de menos de un minuto, 100 niveles y diez mundos. Para iPhone y iPad.",
+  "soon": "Próximamente en el App Store",
+  "get": "Descárgalo en el App Store",
+  "throw": "Tirar una roca",
+  "stop": "Parar a los bichos",
+  "go": "Soltarlos",
+  "n_how": "Cómo se juega",
+  "n_arms": "Defensas",
+  "n_bugs": "Bichos",
+  "n_worlds": "Mundos",
+  "n_faq": "Preguntas",
+  "skip": "Ir al contenido",
+  "menu": "Idioma",
+  "look_h": "Una batalla entera en menos de un minuto",
+  "look_p": "Tres empujones, una mejora a elegir entre dos después de cada uno de los dos primeros, y se acabó. Ganes o pierdas, vuelves con un toque.",
+  "still": "El juego: cientos de bichos morados y amarillos amontonados contra la muralla mientras el castillo mira horrorizado.",
+  "how_h": "Con un dedo basta",
+  "how": [
+   [
+    "Toca",
+    "y cae una roca en pleno montón."
+   ],
+   [
+    "Arrastra",
+    "el caldero por la muralla. Se vuelca solo."
+   ],
+   [
+    "Toca la campana",
+    "cuando la montaña suba demasiado. Tiembla el suelo y se viene todo abajo."
+   ],
+   [
+    "Elige",
+    "una de dos mejoras entre empujones. Sí, una es una vaca."
+   ]
+  ],
+  "arms_h": "Con cosas en la muralla está más tranquilo",
+  "arms_p": "Con las monedas compras nueve defensas que se quedan para siempre. Al mejorar, cada una cambia de aspecto y de forma de pelear.",
+  "bugs_h": "Conoce a quien te trepa",
+  "bugs_p": "La mayoría solo corre, se amontona y sube. Otros tienen ideas propias.",
+  "plain": [
+   "Los de siempre",
+   "uno no es nada; nunca viene uno"
+  ],
+  "boss_h": "Cada cinco niveles, alguien grande",
+  "boss_p": "Del último preferimos no hablar.",
+  "worlds_h": "Diez mundos, el mismo susto",
+  "worlds_p": "100 niveles, de la pradera a las nubes. El castillo se viste para cada mundo.",
+  "faq_h": "Preguntas",
+  "faq": [
+   [
+    "¿Cuándo sale?",
+    "Pronto. Todavía no hay fecha. Cuando esté, el botón de arriba te llevará a él."
+   ],
+   [
+    "¿Cuánto cuesta?",
+    "Descargarlo y jugar, nada. Tiene anuncios y compras opcionales: paquetes de monedas y uno que además quita los anuncios entre partidas."
+   ],
+   [
+    "¿Hay muchos anuncios?",
+    "Ninguno en las cinco primeras partidas y nunca en mitad de una. Después, uno cada cinco o seis partidas más o menos. También hay vídeos que puedes elegir ver a cambio de monedas."
+   ],
+   [
+    "¿Se puede terminar sin pagar?",
+    "Sí, los 100 niveles. Las monedas se ganan jugando."
+   ],
+   [
+    "¿Funciona sin conexión?",
+    "Sí. Sin ella no hay anuncios ni se puede comprar; todo lo demás funciona."
+   ],
+   [
+    "¿Qué necesito?",
+    "Un iPhone o un iPad con iOS 17 o iPadOS 17, o posterior."
+   ],
+   [
+    "¿En qué idiomas está?",
+    "Español, inglés, francés, italiano, alemán, portugués y japonés."
+   ]
+  ],
+  "end_h": "Cuenta contigo",
+  "privacy": "Privacidad",
+  "help": "Ayuda",
+  "write": "Escríbenos",
+  "letters": "Letras: New Rocker y Reggae One (SIL Open Font License)",
+  "lost_h": "Hasta aquí no ha trepado nadie",
+  "lost_p": "Esta página no existe.",
+  "home": "Volver al castillo"
+ },
+ "fr": {
+  "lang": "Français",
+  "tagline": "Une minute. Un château très nerveux. Et beaucoup trop de bestioles violettes.",
+  "about": "Un château de bois et de papier, mort de peur, face à une marée de bestioles qui grimpent. Des parties de moins d'une minute, 100 niveaux et dix mondes. Pour iPhone et iPad.",
+  "soon": "Bientôt sur l'App Store",
+  "get": "Télécharger sur l'App Store",
+  "throw": "Lancer un rocher",
+  "stop": "Arrêter les bestioles",
+  "go": "Les relâcher",
+  "n_how": "Comment jouer",
+  "n_arms": "Défenses",
+  "n_bugs": "Bestioles",
+  "n_worlds": "Mondes",
+  "n_faq": "Questions",
+  "skip": "Aller au contenu",
+  "menu": "Langue",
+  "look_h": "Toute une bataille en moins d'une minute",
+  "look_p": "Trois assauts, une amélioration à choisir entre deux après chacun des deux premiers, et c'est fini. Gagné ou perdu, on repart d'un geste.",
+  "still": "Le jeu : des centaines de bestioles violettes et jaunes entassées contre le rempart, sous le regard horrifié du château.",
+  "how_h": "Un doigt suffit",
+  "how": [
+   [
+    "Touche",
+    "et un rocher tombe en plein dans le tas."
+   ],
+   [
+    "Glisse",
+    "le chaudron le long du rempart. Il se verse."
+   ],
+   [
+    "Sonne la cloche",
+    "quand la montagne monte trop haut. Le sol tremble et tout s'écroule."
+   ],
+   [
+    "Choisis",
+    "une amélioration sur deux entre les assauts. Oui, l'une d'elles est une vache."
+   ]
+  ],
+  "arms_h": "Il se sent mieux avec un rempart bien garni",
+  "arms_p": "Les pièces achètent neuf défenses qui restent pour toujours. En progressant, chacune change d'allure et de façon de se battre.",
+  "bugs_h": "Apprends qui te grimpe dessus",
+  "bugs_p": "La plupart se contentent de courir, de s'entasser et de monter. D'autres ont leurs propres idées.",
+  "plain": [
+   "Les habituelles",
+   "une seule, ce n'est rien ; elle n'est jamais seule"
+  ],
+  "boss_h": "Tous les cinq niveaux, quelqu'un de gros",
+  "boss_p": "Du dernier, nous préférons ne pas parler.",
+  "worlds_h": "Dix mondes, la même panique",
+  "worlds_p": "100 niveaux, de la prairie aux nuages. Le château s'habille pour chaque monde.",
+  "faq_h": "Questions",
+  "faq": [
+   [
+    "Quand sort-il ?",
+    "Bientôt. Il n'y a pas encore de date. Dès qu'il sera là, le bouton en haut de la page t'y mènera."
+   ],
+   [
+    "Combien coûte-t-il ?",
+    "Rien pour le télécharger et y jouer. Il contient des publicités et des achats facultatifs : des lots de pièces, et un lot qui retire aussi les publicités entre les parties."
+   ],
+   [
+    "Y a-t-il beaucoup de publicités ?",
+    "Aucune pendant les cinq premières parties, et jamais au milieu d'une partie. Ensuite, environ une toutes les cinq ou six parties. Il y a aussi des vidéos que tu peux choisir de regarder contre des pièces."
+   ],
+   [
+    "Peut-on le finir sans payer ?",
+    "Oui, les 100 niveaux. Les pièces se gagnent en jouant."
+   ],
+   [
+    "Peut-on jouer sans connexion ?",
+    "Oui. Sans connexion, pas de publicités ni d'achats ; tout le reste fonctionne."
+   ],
+   [
+    "De quoi ai-je besoin ?",
+    "D'un iPhone ou d'un iPad sous iOS 17 ou iPadOS 17, ou plus récent."
+   ],
+   [
+    "Quelles langues parle-t-il ?",
+    "Français, anglais, espagnol, italien, allemand, portugais et japonais."
+   ]
+  ],
+  "end_h": "Il compte sur toi",
+  "privacy": "Confidentialité",
+  "help": "Aide",
+  "write": "Nous écrire",
+  "letters": "Lettres : New Rocker et Reggae One (SIL Open Font License)"
+ },
+ "it": {
+  "lang": "Italiano",
+  "tagline": "Un minuto. Un castello molto nervoso. E un'infinità di mostriciattoli viola.",
+  "about": "Un castello di legno e carta, morto di paura, contro una marea di mostriciattoli che si arrampicano. Partite di meno di un minuto, 100 livelli e dieci mondi. Per iPhone e iPad.",
+  "soon": "Presto sull'App Store",
+  "get": "Scaricalo dall'App Store",
+  "throw": "Lancia un masso",
+  "stop": "Ferma i mostriciattoli",
+  "go": "Liberali",
+  "n_how": "Come si gioca",
+  "n_arms": "Difese",
+  "n_bugs": "Mostriciattoli",
+  "n_worlds": "Mondi",
+  "n_faq": "Domande",
+  "skip": "Vai al contenuto",
+  "menu": "Lingua",
+  "look_h": "Una battaglia intera in meno di un minuto",
+  "look_p": "Tre assalti, un potenziamento da scegliere tra due dopo ciascuno dei primi due, e via. Che tu vinca o perda, si riparte con un tocco.",
+  "still": "Il gioco: centinaia di mostriciattoli viola e gialli ammucchiati contro le mura mentre il castello guarda inorridito.",
+  "how_h": "Basta un dito",
+  "how": [
+   [
+    "Tocca",
+    "e un masso cade nel mezzo del mucchio."
+   ],
+   [
+    "Trascina",
+    "il calderone lungo le mura. Si rovescia."
+   ],
+   [
+    "Suona la campana",
+    "quando la montagna sale troppo. La terra trema e viene giù tutto."
+   ],
+   [
+    "Scegli",
+    "uno di due potenziamenti tra un assalto e l'altro. Sì, uno è una mucca."
+   ]
+  ],
+  "arms_h": "Con qualcosa sulle mura è più tranquillo",
+  "arms_p": "Con le monete compri nove difese che restano per sempre. Migliorando, ognuna cambia aspetto e modo di combattere.",
+  "bugs_h": "Scopri chi ti si arrampica addosso",
+  "bugs_p": "La maggior parte corre, si ammucchia e sale. Altri hanno idee tutte loro.",
+  "plain": [
+   "I soliti",
+   "uno non è niente; non è mai uno"
+  ],
+  "boss_h": "Ogni cinque livelli, qualcuno di grosso",
+  "boss_p": "Dell'ultimo preferiamo non parlare.",
+  "worlds_h": "Dieci mondi, lo stesso panico",
+  "worlds_p": "100 livelli, dal prato alle nuvole. Il castello si veste per ogni mondo.",
+  "faq_h": "Domande",
+  "faq": [
+   [
+    "Quando esce?",
+    "Presto. Non c'è ancora una data. Quando sarà uscito, il pulsante in cima alla pagina ti ci porterà."
+   ],
+   [
+    "Quanto costa?",
+    "Scaricarlo e giocare, niente. Ha pubblicità e acquisti facoltativi: pacchetti di monete e uno che toglie anche la pubblicità tra le partite."
+   ],
+   [
+    "C'è molta pubblicità?",
+    "Nessuna nelle prime cinque partite e mai nel mezzo di una. Poi, circa una ogni cinque o sei partite. Ci sono anche video che puoi scegliere di guardare in cambio di monete."
+   ],
+   [
+    "Si può finire senza pagare?",
+    "Sì, tutti i 100 livelli. Le monete si guadagnano giocando."
+   ],
+   [
+    "Funziona senza connessione?",
+    "Sì. Senza connessione non ci sono pubblicità né acquisti; tutto il resto funziona."
+   ],
+   [
+    "Che cosa mi serve?",
+    "Un iPhone o un iPad con iOS 17 o iPadOS 17, o successivi."
+   ],
+   [
+    "In che lingue è?",
+    "Italiano, inglese, spagnolo, francese, tedesco, portoghese e giapponese."
+   ]
+  ],
+  "end_h": "Conta su di te",
+  "privacy": "Privacy",
+  "help": "Aiuto",
+  "write": "Scrivici",
+  "letters": "Caratteri: New Rocker e Reggae One (SIL Open Font License)"
+ },
+ "de": {
+  "lang": "Deutsch",
+  "tagline": "Eine Minute. Eine sehr nervöse Burg. Und viel zu viele lila Biester.",
+  "about": "Eine Burg aus Holz und Papier, starr vor Angst, gegen eine Flut kletternder Biester. Runden unter einer Minute, 100 Level und zehn Welten. Für iPhone und iPad.",
+  "soon": "Bald im App Store",
+  "get": "Im App Store laden",
+  "throw": "Felsen werfen",
+  "stop": "Biester anhalten",
+  "go": "Loslassen",
+  "n_how": "So geht's",
+  "n_arms": "Verteidigung",
+  "n_bugs": "Biester",
+  "n_worlds": "Welten",
+  "n_faq": "Fragen",
+  "skip": "Zum Inhalt",
+  "menu": "Sprache",
+  "look_h": "Eine ganze Schlacht in unter einer Minute",
+  "look_p": "Drei Angriffe, nach den ersten beiden jeweils eine von zwei Verbesserungen, fertig. Gewonnen oder verloren: Ein Tippen, und es geht weiter.",
+  "still": "Das Spiel: Hunderte lila und gelbe Biester stapeln sich an der Mauer, und die Burg sieht entsetzt zu.",
+  "how_h": "Ein Finger genügt",
+  "how": [
+   [
+    "Tippen",
+    "und ein Felsbrocken landet mitten im Haufen."
+   ],
+   [
+    "Ziehen",
+    "und der Kessel wandert über die Mauer und kippt sich aus."
+   ],
+   [
+    "Läuten",
+    "und zwar die Glocke, wenn der Berg zu hoch wird. Die Erde bebt, und alles stürzt ein."
+   ],
+   [
+    "Wählen",
+    "zwischen den Angriffen: eine von zwei Verbesserungen. Ja, eine davon ist eine Kuh."
+   ]
+  ],
+  "arms_h": "Mit etwas auf der Mauer ist ihr wohler",
+  "arms_p": "Für Münzen gibt es neun Verteidigungen, die für immer bleiben. Beim Ausbauen ändern sie ihr Aussehen und ihre Art zu kämpfen.",
+  "bugs_h": "Wer da an dir hochklettert",
+  "bugs_p": "Die meisten rennen, stapeln sich und klettern. Andere haben eigene Ideen.",
+  "plain": [
+   "Die Üblichen",
+   "eines ist harmlos; es kommt nie eines"
+  ],
+  "boss_h": "Alle fünf Level jemand Großes",
+  "boss_p": "Über den Letzten reden wir lieber nicht.",
+  "worlds_h": "Zehn Welten, dieselbe Panik",
+  "worlds_p": "100 Level, von der Wiese bis in die Wolken. Die Burg zieht sich für jede Welt um.",
+  "faq_h": "Fragen",
+  "faq": [
+   [
+    "Wann erscheint es?",
+    "Bald. Ein Datum gibt es noch nicht. Sobald es da ist, führt dich der Knopf oben auf der Seite hin."
+   ],
+   [
+    "Was kostet es?",
+    "Laden und Spielen kostet nichts. Es gibt Werbung und freiwillige Käufe: Münzpakete und ein Paket, das auch die Werbung zwischen den Runden entfernt."
+   ],
+   [
+    "Gibt es viel Werbung?",
+    "Keine in den ersten fünf Runden und nie mitten in einer Runde. Danach etwa alle fünf bis sechs Runden eine. Außerdem gibt es Videos, die du für Münzen ansehen kannst, wenn du möchtest."
+   ],
+   [
+    "Kann man es ohne Bezahlen schaffen?",
+    "Ja, alle 100 Level. Münzen verdienst du beim Spielen."
+   ],
+   [
+    "Geht es ohne Verbindung?",
+    "Ja. Ohne Verbindung gibt es keine Werbung und keine Käufe; alles andere funktioniert."
+   ],
+   [
+    "Was brauche ich?",
+    "Ein iPhone oder iPad mit iOS 17 oder iPadOS 17 oder neuer."
+   ],
+   [
+    "Welche Sprachen spricht es?",
+    "Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch und Japanisch."
+   ]
+  ],
+  "end_h": "Sie zählt auf dich",
+  "privacy": "Datenschutz",
+  "help": "Hilfe",
+  "write": "Schreib uns",
+  "letters": "Schriften: New Rocker und Reggae One (SIL Open Font License)"
+ },
+ "pt": {
+  "lang": "Português",
+  "tagline": "Um minuto. Um castelo muito nervoso. E bichinhos roxos demais.",
+  "about": "Um castelo de madeira e papel, morto de medo, contra uma maré de bichinhos que escalam. Partidas de menos de um minuto, 100 fases e dez mundos. Para iPhone e iPad.",
+  "soon": "Em breve na App Store",
+  "get": "Baixar na App Store",
+  "throw": "Jogar uma pedra",
+  "stop": "Parar os bichinhos",
+  "go": "Soltar os bichinhos",
+  "n_how": "Como se joga",
+  "n_arms": "Defesas",
+  "n_bugs": "Bichinhos",
+  "n_worlds": "Mundos",
+  "n_faq": "Perguntas",
+  "skip": "Ir para o conteúdo",
+  "menu": "Idioma",
+  "look_h": "Uma batalha inteira em menos de um minuto",
+  "look_p": "Três ataques, uma melhoria para escolher entre duas depois de cada um dos dois primeiros, e acabou. Ganhando ou perdendo, você volta com um toque.",
+  "still": "O jogo: centenas de bichinhos roxos e amarelos amontoados contra a muralha enquanto o castelo olha horrorizado.",
+  "how_h": "Basta um dedo",
+  "how": [
+   [
+    "Toque",
+    "e uma pedra cai bem no meio do monte."
+   ],
+   [
+    "Arraste",
+    "o caldeirão pela muralha. Ele derrama."
+   ],
+   [
+    "Toque o sino",
+    "quando a montanha subir demais. O chão treme e desaba tudo."
+   ],
+   [
+    "Escolha",
+    "uma de duas melhorias entre os ataques. Sim, uma delas é uma vaca."
+   ]
+  ],
+  "arms_h": "Com coisas na muralha ele fica mais calmo",
+  "arms_p": "As moedas compram nove defesas que ficam para sempre. Ao melhorar, cada uma muda de visual e de jeito de lutar.",
+  "bugs_h": "Conheça quem está subindo em você",
+  "bugs_p": "A maioria só corre, se amontoa e sobe. Outros têm ideias próprias.",
+  "plain": [
+   "Os de sempre",
+   "um não é nada; nunca vem um só"
+  ],
+  "boss_h": "A cada cinco fases, alguém grande",
+  "boss_p": "Do último, preferimos não falar.",
+  "worlds_h": "Dez mundos, o mesmo susto",
+  "worlds_p": "100 fases, do campo às nuvens. O castelo se veste para cada mundo.",
+  "faq_h": "Perguntas",
+  "faq": [
+   [
+    "Quando sai?",
+    "Em breve. Ainda não há data. Quando sair, o botão no topo da página levará você até ele."
+   ],
+   [
+    "Quanto custa?",
+    "Baixar e jogar, nada. Tem anúncios e compras opcionais: pacotes de moedas e um que também tira os anúncios entre partidas."
+   ],
+   [
+    "Tem muitos anúncios?",
+    "Nenhum nas cinco primeiras partidas e nunca no meio de uma. Depois, cerca de um a cada cinco ou seis partidas. Também há vídeos que você pode escolher ver em troca de moedas."
+   ],
+   [
+    "Dá para terminar sem pagar?",
+    "Sim, as 100 fases. As moedas são ganhas jogando."
+   ],
+   [
+    "Funciona sem conexão?",
+    "Sim. Sem ela não há anúncios nem compras; todo o resto funciona."
+   ],
+   [
+    "Do que eu preciso?",
+    "De um iPhone ou iPad com iOS 17 ou iPadOS 17, ou mais recente."
+   ],
+   [
+    "Em que idiomas está?",
+    "Português, inglês, espanhol, francês, italiano, alemão e japonês."
+   ]
+  ],
+  "end_h": "Ele conta com você",
+  "privacy": "Privacidade",
+  "help": "Ajuda",
+  "write": "Escreva para nós",
+  "letters": "Letras: New Rocker e Reggae One (SIL Open Font License)"
+ },
+ "ja": {
+  "lang": "日本語",
+  "tagline": "1分で決着。びびりなお城に、むらさきの大群がよじ登ってくる！",
+  "about": "木と紙でできたびびりなお城が、よじ登ってくる大群に立ち向かいます。1プレイ1分以内、全100ステージ、10の世界。iPhoneとiPadに対応。",
+  "soon": "App Storeで近日公開",
+  "get": "App Storeで入手",
+  "throw": "岩を投げる",
+  "stop": "動きを止める",
+  "go": "動かす",
+  "n_how": "遊び方",
+  "n_arms": "守り",
+  "n_bugs": "敵",
+  "n_worlds": "世界",
+  "n_faq": "質問",
+  "skip": "本文へ",
+  "menu": "言語",
+  "look_h": "1分以内にひと合戦",
+  "look_p": "攻撃は3回。1回目と2回目のあとに、2つの強化から1つを選ぶだけ。勝っても負けても、タップひとつですぐ再挑戦。",
+  "still": "ゲーム画面：城壁に積み重なるむらさきと黄色の大群を、お城がおびえた顔で見ている。",
+  "how_h": "指1本で遊べます",
+  "how": [
+   [
+    "タップ",
+    "群れのまんなかに岩が落ちます。"
+   ],
+   [
+    "ドラッグ",
+    "大釜を城壁にそって動かすと、ザバーッ。"
+   ],
+   [
+    "鐘を鳴らす",
+    "山が高くなりすぎたら鐘を。地面がゆれて、ぜんぶ崩れます。"
+   ],
+   [
+    "えらぶ",
+    "攻撃の合間に、2つの強化から1つ。はい、牛もあります。"
+   ]
+  ],
+  "arms_h": "城壁に何かあると安心します",
+  "arms_p": "コインで買える9つの守りは、ずっと残ります。強化すると見た目も戦い方も変わります。",
+  "bugs_h": "よじ登ってくるのは、こんな敵",
+  "bugs_p": "ほとんどは走って、積み重なって、登ってくるだけ。でも、くせ者もいます。",
+  "plain": [
+   "いつもの敵",
+   "1匹なら平気。でも1匹では来ません"
+  ],
+  "boss_h": "5ステージごとに大物が登場",
+  "boss_p": "最後の相手については、まだ話したくありません。",
+  "worlds_h": "10の世界、どこでもびびり",
+  "worlds_p": "草原から雲の上まで、全100ステージ。お城は世界ごとに着がえます。",
+  "faq_h": "質問",
+  "faq": [
+   [
+    "いつ公開されますか？",
+    "近日公開です。日付はまだ決まっていません。公開されたら、ページ上のボタンから入手できます。"
+   ],
+   [
+    "いくらですか？",
+    "ダウンロードもプレイも無料です。広告と任意の課金があります。コインのパックと、プレイの合間の広告もなくなるパックです。"
+   ],
+   [
+    "広告は多いですか？",
+    "最初の5プレイにはありません。プレイの途中にも出ません。その後は5〜6プレイに1回ほどです。コインがもらえる動画を、自分で選んで見ることもできます。"
+   ],
+   [
+    "課金なしで最後まで遊べますか？",
+    "はい、全100ステージ遊べます。コインはプレイして集められます。"
+   ],
+   [
+    "オフラインで遊べますか？",
+    "はい。オフラインでは広告も購入もありませんが、ほかはすべて遊べます。"
+   ],
+   [
+    "必要なものは？",
+    "iOS 17またはiPadOS 17以降のiPhoneかiPadです。"
+   ],
+   [
+    "対応言語は？",
+    "日本語、英語、スペイン語、フランス語、イタリア語、ドイツ語、ポルトガル語です。"
+   ]
+  ],
+  "end_h": "お城はあなたが頼りです",
+  "privacy": "プライバシー",
+  "help": "ヘルプ",
+  "write": "お問い合わせ",
+  "letters": "書体：New Rocker、Reggae One（SIL Open Font License）"
+ }
+}
