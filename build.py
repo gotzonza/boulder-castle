@@ -130,7 +130,7 @@ def page(l):
     how = "".join(f'<li class="hang"><div class="art">{how_art[k]}</div><div class="tag"><h3>{E(a)}</h3><p>{E(b)}</p></div></li>' for k, (a, b) in enumerate(t["how"]))
     arms = "".join(f'<li>{img(up, "arm-" + k)}<div><h3>{E(w["D_" + k])}</h3><p>{E(w["W_" + k])}</p></div></li>' for k in ARMS)
     bug = lambda pic, a, b, tip="": f'<li>{img(up, pic)}<h3>{E(cap(a))}</h3><p>{E(cap(b))}</p>' + (f'<p class="tip">{E(tip)}</p>' if tip else "") + "</li>"
-    alts = {"meet": f'{cap(w["N_jumper"])}: {w["H_jumper"]}', "offer": f'{w["Y_fire"]} / {w["Y_cow"]}', "shop": w["WORKSHOP"], "album": w["ALBUM"]}
+    alts = {"meet": f'{cap(w["N_jumper"])}: {w["H_jumper"]}', "offer": w["Y_cow"], "shop": w["WORKSHOP"], "album": w["ALBUM"]}
     papers = "".join(f'<li>{img(up, f"page-{k}-{l}", a)}</li>' for k, a in alts.items())
     bugs = bug("foe-plain", *t["plain"]) + "".join(bug("foe-" + k, w["N_" + k], w["A_" + k], w["H_" + k]) for k in BUGS)
     bosses = "".join(bug("boss-" + k, w["N_" + k], w["A_" + k], w["H_" + k]) for k in BOSSES)
