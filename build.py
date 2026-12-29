@@ -2,7 +2,7 @@
 """Builds the site into docs/. The name of the game is only in src/site.json.
 ./build.py           writes the pages and cuts the letters down to the characters in use
 ./build.py --fast    pages only"""
-import html, json, math, os, random, re, shutil, sys
+import hashlib, html, json, math, os, random, re, shutil, sys
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__)); SRC = ROOT + "/src"; OUT = ROOT + "/docs"
@@ -18,6 +18,9 @@ ARMS = "rock oil wall bows kinds quake tar fist bees".split()
 BUGS = "barrel jumper balloon shield pot iron puffer cookie juggler kite".split()
 BOSSES = "fat mole frog yeti blob ghost crab octopus tiers mixer strongman tamer storm".split()
 
+def stamp(f):
+    """Its content in the address: browsers keep files for ten minutes, and a new page must never run with old code."""
+    return f"{f}?v={hashlib.sha256(open(f'{OUT}/{f}', 'rb').read()).hexdigest()[:10]}"
 def name(l): return SITE["names"].get(l, SITE["name"])
 def sizes(path):
     """Width and height of a webp, so that nothing jumps while it loads."""
@@ -107,7 +110,7 @@ def head(l, up, title, about, file, alts=None):
 {far}<link rel="icon" href="{up}img/icon.png">
 <link rel="apple-touch-icon" href="{up}img/icon.png">
 <link rel="preload" href="{up}fonts/{'reggae' if l == 'ja' else 'rocker'}.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}style.css">
+<link rel="stylesheet" href="{up}{stamp("style.css")}">
 </head>
 '''
 
@@ -162,7 +165,7 @@ def page(l):
 </main>
 {foot(l, up)}
 <div class="tide" aria-hidden="true"><i></i><i></i></div>
-<script src="{up}castle.js" defer></script>
+<script src="{up}{stamp("castle.js")}" defer></script>
 </body>
 </html>
 '''
