@@ -15,7 +15,7 @@ LEGAL = {"privacy.html": ("en", "privacy", "privacidad.html"), "privacidad.html"
          "support.html": ("en", "help", "ayuda.html"), "ayuda.html": ("es", "help", "support.html")}
 WORLDS = "meadow desert swamp snow volcano moon sea cake circus sky".split()
 ARMS = "rock oil wall bows kinds quake tar fist bees".split()
-BUGS = "barrel jumper balloon shield pot iron puffer cookie juggler kite".split()
+BUGS = "barrel jumper small_fat balloon shield big_fat pot iron puffer cookie juggler kite".split()
 BOSSES = "fat mole frog yeti blob ghost crab octopus tiers mixer strongman tamer storm".split()
 
 def stamp(f):
@@ -129,9 +129,11 @@ def page(l):
     how_art = [img(up, "arm-boulder"), img(up, "arm-oil"), img(up, "arm-quake"), img(up, "arm-cow")]
     how = "".join(f'<li class="hang"><div class="art">{how_art[k]}</div><div class="tag"><h3>{E(a)}</h3><p>{E(b)}</p></div></li>' for k, (a, b) in enumerate(t["how"]))
     arms = "".join(f'<li>{img(up, "arm-" + k)}<div><h3>{E(w["D_" + k])}</h3><p>{E(w["W_" + k])}</p></div></li>' for k in ARMS)
-    bug = lambda pic, a, b: f'<li>{img(up, pic)}<h3>{E(cap(a))}</h3><p>{E(cap(b))}</p></li>'
-    bugs = bug("foe-plain", *t["plain"]) + "".join(bug("foe-" + k, w["N_" + k], w["H_" + k]) for k in BUGS)
-    bosses = "".join(bug("boss-" + k, w["N_" + k], w["H_" + k]) for k in BOSSES)
+    bug = lambda pic, a, b, tip="": f'<li>{img(up, pic)}<h3>{E(cap(a))}</h3><p>{E(cap(b))}</p>' + (f'<p class="tip">{E(tip)}</p>' if tip else "") + "</li>"
+    alts = {"meet": f'{cap(w["N_jumper"])}: {w["H_jumper"]}', "offer": f'{w["Y_fire"]} / {w["Y_cow"]}', "shop": w["WORKSHOP"], "album": w["ALBUM"]}
+    papers = "".join(f'<li>{img(up, f"page-{k}-{l}", a)}</li>' for k, a in alts.items())
+    bugs = bug("foe-plain", *t["plain"]) + "".join(bug("foe-" + k, w["N_" + k], w["A_" + k], w["H_" + k]) for k in BUGS)
+    bosses = "".join(bug("boss-" + k, w["N_" + k], w["A_" + k], w["H_" + k]) for k in BOSSES)
     worlds = "".join(f'<li><figure>{img(up, "world-" + k)}<figcaption>{E(cap(w["W_" + k]))}</figcaption></figure></li>' for k in WORLDS)
     faq = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in t["faq"])
     film = f'<video controls playsinline preload="none" poster="{up}img/still.webp" src="{up}{SITE["video"]}"></video>' if SITE["video"] else img(up, "still", t["still"])
@@ -151,7 +153,7 @@ def page(l):
 
 <section class="look" id="look">{edge(3)}<div class="wrap"><div class="theatre"><div class="film">{film}</div><i class="cur l"></i><i class="cur r"></i><i class="val"></i></div><div class="words"><h2>{E(t["look_h"])}</h2><p>{E(t["look_p"])}</p></div></div></section>
 
-<section class="how" id="how">{edge(8)}<div class="wrap"><h2>{E(t["how_h"])}</h2><ul class="beam">{how}</ul></div></section>
+<section class="how" id="how">{edge(8)}<div class="wrap"><h2>{E(t["how_h"])}</h2><ul class="beam">{how}</ul></div><ul class="papers" tabindex="0" aria-label="{E(n)}">{papers}</ul><div></div></section>
 
 <section class="arms" id="arms">{edge(21, "saw")}<div class="wrap"><h2>{E(t["arms_h"])}</h2><p class="lead">{E(t["arms_p"])}</p><ul class="shelves">{arms}</ul></div></section>
 

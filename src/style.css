@@ -89,6 +89,12 @@ button:hover{background:#ffcf5a}button:active{transform:translateY(3px)}
 .hang:nth-child(even) .tag{clip-path:TORN2}
 .tag h3{font-size:1.85rem;color:var(--red)}.tag p{margin-top:.35rem}
 
+.papers{display:flex;justify-content:safe center;gap:clamp(1rem,2.2vw,1.9rem);max-width:76rem;margin:4.5rem auto 0;padding:1rem var(--gap) 1.6rem;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+.papers::-webkit-scrollbar{display:none}
+.papers li{flex:1 0 13.5rem;max-width:16.5rem;scroll-snap-align:center;background:var(--light);padding:.55rem;box-shadow:.25rem .55rem 0 rgba(43,33,29,.28)}
+.papers li:nth-child(odd){transform:rotate(-1.1deg)}.papers li:nth-child(even){transform:rotate(.9deg)}
+.papers img{width:100%}
+
 /* ---- the workshop */
 .arms{--here:#7d4a2c;--back:#4e2c1c;background:repeating-linear-gradient(90deg,#7d4a2c 0 11rem,#74432a 11rem 21rem,#643722 21rem 21.2rem);color:var(--light)}
 .shelves{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2.6rem;row-gap:2.6rem}
@@ -100,10 +106,11 @@ button:hover{background:#ffcf5a}button:active{transform:translateY(3px)}
 
 /* ---- who climbs */
 .bugs{--here:#33195a;--back:#1d0d38;background:var(--here);color:var(--light)}
-.foes{display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:2.6rem 1.6rem;margin-top:2.8rem}
+.foes{display:grid;grid-template-columns:repeat(auto-fill,minmax(11.5rem,1fr));gap:2.8rem 1.8rem;margin-top:2.8rem}
 .foes img{height:11.5rem;width:auto;object-fit:contain;object-position:0 100%;transition:transform .25s cubic-bezier(.3,1.8,.5,1);transform-origin:50% 100%}
 .foes li:hover img{transform:translateY(-.6rem) rotate(4deg)}
-.foes h3{margin-top:.8rem;color:#ffd46a}.foes p{margin-top:.2rem;line-height:1.4}
+.foes h3{margin-top:.8rem;color:#ffd46a}.foes p{margin-top:.25rem;font-size:1rem;line-height:1.4}
+.foes .tip{margin-top:.45rem;padding-left:.7rem;border-left:3px solid var(--rust);color:#ffe3b0}
 .h2{margin-top:5.5rem}
 .big{grid-template-columns:repeat(auto-fill,minmax(13rem,1fr))}
 .last{margin-top:2.6rem;font-size:1.2rem}
