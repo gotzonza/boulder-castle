@@ -2,7 +2,7 @@
 
 Static, no dependencies, no trackers. `docs/` is what is served (GitHub Pages, branch `main`, folder `/docs`).
 
-- `src/site.json`: the name of the game (only here), address of the page, App Store link, video, contact. Empty `store` shows "coming soon"; empty `video` shows a still.
+- `src/site.json`: the name of the game (only here), address of the page, App Store link, video, contact. `rock` is the letter of the name that is drawn as a rock, counting from 0, or `null`. Empty `store` shows "coming soon"; empty `video` shows a still.
 - `src/text.json`: the seven languages. `src/words.json`: names of bugs, defences and worlds, taken from the game.
 - `src/legal/`: privacy and help, English and Spanish.
 - `./build.py` writes `docs/` (needs [uv](https://docs.astral.sh/uv/)); `./build.py --fast` skips the fonts. Run it in full after changing the name or any text.

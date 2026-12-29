@@ -2,7 +2,7 @@
 """Builds the site into docs/. The name of the game is only in src/site.json.
 ./build.py           writes the pages and cuts the letters down to the characters in use
 ./build.py --fast    pages only"""
-import html, json, os, random, re, shutil, sys
+import html, json, math, os, random, re, shutil, sys
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__)); SRC = ROOT + "/src"; OUT = ROOT + "/docs"
@@ -67,12 +67,18 @@ CLOUD = "M20 78Q2 74 6 56Q9 40 28 42Q30 18 56 18Q74 2 96 14Q118 4 132 26Q156 22 
 def clouds():
     return "".join(f'<svg class="cloud c{k}" viewBox="0 0 180 90" aria-hidden="true"><path d="M58 20V-900M124 20V-900" stroke="#fffaf0" stroke-width="1.6"/><path d="{CLOUD}" transform="translate(3 6)" fill="#2b211d" opacity=".16"/><path d="{CLOUD}" fill="#fffaf0"/><path d="M20 78Q8 74 9 62Q60 70 172 62Q174 74 156 78Z" fill="#dfe6f4"/></svg>' for k in range(1, 5))
 
+def stone():
+    """The rock of the logo, that stands for a letter: the same shape, cut out of card like the letters."""
+    ring = lambda q, x=0, y=0: " ".join(f"{x + math.cos(math.tau * i / 11) * q * (1 + .07 * math.sin(5 + i * 2.7)):.1f},{y + math.sin(math.tau * i / 11) * q * (1 + .07 * math.sin(5 + i * 2.7)):.1f}" for i in range(11))
+    cut = [(120, 5, 13, "#2b211d", .35), (120, 0, 5, "#b98a55", 1), (120, 0, 0, "#fff3d8", 1), (100, 0, 0, "#8b8f99", 1), (72, -16, -16, "#a7abb5", 1), (20, 34, 40, "#70747f", 1), (13, -42, -40, "#c9ccd3", 1)]
+    return '<svg class="stone" viewBox="-140 -140 280 280"><g transform="rotate(11)">' + "".join(f'<polygon points="{ring(q, x, y)}" fill="{c}" opacity="{o}"/>' for q, x, y, c, o in cut) + "</g></svg>"
+
 def logo(l):
     """Letters cut out one by one: each word in its colour, none of them quite straight."""
-    r = random.Random(11); words = name(l).split(" ")
+    r = random.Random(11); words = name(l).split(" "); rock = SITE.get("rock") if name(l) == SITE["name"] else None
     out = []
     for i, w in enumerate(words):
-        out.append(f'<span class="w w{i % 2}">' + "".join(f'<span style="--r:{r.uniform(-5, 5):.1f}deg;--y:{r.uniform(-.04, .04):.3f}em">{E(c)}</span>' for c in w) + "</span>")
+        out.append(f'<span class="w w{i % 2}">' + "".join(f'<span style="--r:{r.uniform(-5, 5):.1f}deg;--y:{r.uniform(-.04, .04):.3f}em">{stone() if i == 0 and k == rock else E(c)}</span>' for k, c in enumerate(w)) + "</span>")
     longest = max(sum(1.9 if ord(c) > 0x2e80 else 1 for c in w) for w in words)
     return f'<h1 style="--n:{longest}" aria-label="{E(name(l))}"><span aria-hidden="true">{" ".join(out)}</span></h1>'
 

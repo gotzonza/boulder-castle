@@ -1,7 +1,7 @@
 /* Paper, wood and paint, with the colours of the game. TORN1..6 are cut by build.py. */
 @font-face{font-family:Rocker;src:url(fonts/rocker.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Reggae;src:url(fonts/reggae.woff2) format("woff2");font-display:swap}
-:root{--ink:#2b211d;--red:#a82f1c;--rust:#c9502f;--cream:#f6e7c8;--light:#fffaf0;--tan:#e9c79a;--gold:#f0b434;--plum:#7a4fd0;--blue:#2c6fcf;--night:#2b1646;--wood:#a8693a;--dark:#5b3a2c;
+:root{--ink:#2b211d;--red:#a82f1c;--rust:#c9502f;--cream:#f6e7c8;--light:#fffaf0;--tan:#e9c79a;--gold:#f0b434;--plum:#7a4fd0;--blue:#2f6fc4;--night:#2b1646;--wood:#a8693a;--dark:#5b3a2c;
 --big:Rocker,Georgia,serif;--text:"Avenir Next",Avenir,"Trebuchet MS","Segoe UI",sans-serif;--gap:clamp(1.1rem,4vw,3rem)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding:1rem 0 8rem;-webkit-text-size-adjust:100%}
@@ -48,8 +48,9 @@ section:not(.hero){padding:clamp(3.5rem,8vw,6.5rem) 0 clamp(6rem,13vw,10.5rem)}
 .say>*{pointer-events:auto}
 h1{font-size:min(9.5rem,calc(41vw / (var(--n) * .56)));line-height:.86;margin-left:-.03em}
 h1 .w{display:block;white-space:nowrap;color:var(--blue)}h1 .w1{color:var(--rust)}
-h1 .w span{display:inline-block;transform:translateY(var(--y)) rotate(var(--r));paint-order:stroke fill;-webkit-text-stroke:.13em #fff1d4;text-shadow:.02em .05em 0 #b9854f,.035em .085em 0 rgba(43,33,29,.35)}
+h1 .w span{display:inline-block;transform:translateY(var(--y)) rotate(var(--r));paint-order:stroke fill;-webkit-text-stroke:.13em #fff3d8;text-shadow:.02em .05em 0 #b98a55,.035em .085em 0 rgba(43,33,29,.35)}
 h1 .w span+span{margin-left:-.015em}
+.stone{display:inline-block;width:.74em;height:.74em;margin:0 -.045em;vertical-align:-.11em;overflow:visible}
 .tagline{margin:1.5rem 0 1.4rem;font-size:1.3rem;font-weight:600;line-height:1.4;max-width:25rem}
 .badge{display:inline-block;background:var(--ink);color:var(--light);font-size:1.45rem;padding:1.05rem 1.7rem 1rem;clip-path:TORN3;transform:rotate(-1.4deg);text-decoration:none}
 a.badge{background:var(--red)}a.badge:hover{background:#8c2413}
